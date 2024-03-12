@@ -1,3 +1,9 @@
+Participantes: 
+Caroline Cabral - 32366256
+Guilherme Dores - 32368089
+Renata Ardito - 32326416
+
+
 Cenário de negócio / Concepção: 
 1. O problema ou oportunidade percebida; 
 - O problema percebido é o aumento significativo na demanda da empresa de vendas online de livros, o que pode sobrecarregar os processos existentes de gestão de estoque, conferência de produtos e embalagem. A oportunidade é otimizar esses processos através da automação para lidar com o aumento da demanda de forma eficiente e garantir a satisfação do cliente.
