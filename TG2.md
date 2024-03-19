@@ -1,3 +1,5 @@
+Participantes: Caroline Cabral - 32366256 Guilherme Dores - 32368089 Renata Ardito - 32326416
+
 TG2 - Modelagem de negócio e prototipação 
 
 
