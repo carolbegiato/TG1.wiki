@@ -26,7 +26,8 @@ Na plataforma teria uma página de catálogo e de pesquisa. Além de carrinho, p
 - Escrita ou Tradução corretas; 
 - Encaminhamento; 
 - Tempo de processamento; 
-- Embalagem / forma de encaminhamento. 
+- Embalagem / forma de encaminhamento.
+ 
 Modelos de caso de uso:
 
 1. Identificar casos de uso de negócio por ator (cumpri metas do usuário).
@@ -43,16 +44,13 @@ Entregador:
 Leva o pedido ao correio para entregar ao cliente
 
 2. Descrever os casos de uso de forma resumida.
--Usuário registra-se no sistema; 
--Usuário efetua o login no sistema; 
--Usuário olha e escolhe o livro desejado;
--Equipe verifica o estado do livro escolhido; 
--Usuário efetua o pagamento; 
--Equipe embala o livro e leva a área de entrega; 
--Entregador leva o produto até o correio.
+-
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa
--Equipe analisa o estado do livro que o usuário escolheu e se o produto estiver em bom estado é embalado e levado a área de entrega
+![image](https://github.com/carolbegiato/TG1/assets/163134994/3b05ead0-86f0-43b0-96fd-940e5c73c42f)
+![image](https://github.com/carolbegiato/TG1/assets/163134994/44f21bee-baa3-4e9f-945a-e4daff5a93d3)
+![image](https://github.com/carolbegiato/TG1/assets/163134994/ee5638ca-021e-44e9-9a6d-ba50be05ddd3)
+![image](https://github.com/carolbegiato/TG1/assets/163134994/12013375-d2f0-4239-99b9-700112e9b90d)
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 
