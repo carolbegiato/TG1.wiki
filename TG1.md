@@ -44,7 +44,7 @@ Entregador:
 Leva o pedido ao correio para entregar ao cliente
 
 2. Descrever os casos de uso de forma resumida.
--
+-O Usuário se registra no sistema. Com o registro feito ele pode efetuar o login e ter acesso a plataforma por meio de seu email e senha. Na plataforma ele tem acesso a uma diversidade de livros onde ele pode escolher o livro de sua preferencia, e segue para a área de finalização onde efetua o pagamento . Após a confirmação do pedido, a Equipe prepara a encomenda verificando o estado , embalando e levando o produto para a área de entrega. O entregador recebe o pedido pronto e leva o produto aos correios.
 
 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa
 ![image](https://github.com/carolbegiato/TG1/assets/163134994/3b05ead0-86f0-43b0-96fd-940e5c73c42f)
