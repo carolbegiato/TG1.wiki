@@ -83,5 +83,6 @@ Os livros emprestados devem ser devolvidos dentro do prazo especificado pela bib
 4.2 **Inspeção de Livros**
 A equipe da biblioteca deve seguir um procedimento padrão para inspecionar a condição de cada livro antes de confirmar o empréstimo.
 Os livros danificados devem ser marcados como indisponíveis para empréstimo até que sejam reparados ou substituídos.
+
 Esta especificação de requisitos define os requisitos funcionais, não funcionais e as regras de negócio para o sistema da Biblioteca Online. Esses requisitos servem como base para o desenvolvimento e implementação do sistema, garantindo que atenda às necessidades dos usuários e às políticas da biblioteca.
 
