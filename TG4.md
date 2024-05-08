@@ -9,8 +9,6 @@ TG4 - Modelos de interação com aplicação de padrões GRASP
 
 - Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
 
-**Aplicação de Padrões GRASP:**
-
 **Controller (Controlador):**
 
 Responsabilidade: O objeto que controla o fluxo geral do processo.
@@ -29,17 +27,7 @@ Responsabilidade: O objeto que possui as informações necessárias para realiza
 
 Aplicação: O objeto Estoque é responsável por verificar a disponibilidade do livro, pois possui as informações sobre o estado do estoque.
 
-**Low Coupling (Baixo Acoplamento):**
-
-Responsabilidade: Reduzir o acoplamento entre classes, promovendo maior flexibilidade e facilidade de manutenção.
-
-Aplicação: O sistema é projetado de forma que os objetos interajam entre si de forma independente, reduzindo a dependência entre eles. Por exemplo, o Sistema solicita a conferência do livro à Equipe de Conferência, mas não precisa saber os detalhes de como a conferência é feita.
-
-**High Cohesion (Alta Coesão):**
-
-Responsabilidade: Agrupar funcionalidades relacionadas em um único objeto.
-
-Aplicação: Cada objeto no sistema tem uma responsabilidade clara e específica, como verificar estoque, conferir livro, embalar livro, etc., promovendo a alta coesão e facilitando a manutenção e entendimento do sistema.
-
 
 - Descreva como os padrões foram aplicados e o motivo de sua utilização.
+
+O Cliente inicia o processo, fazendo login ou entrando no sistema. A View recebe a solicitação do Cliente e exibe a tela de boas-vindas. O Cliente seleciona o livro desejado. A View envia a solicitação para o Controller, que registra o pedido. O Controller solicita ao Cliente informações sobre o pagamento. O Cliente informa a quantidade e confirma o pagamento. O Controller verifica o estoque e retorna o preço total. O Cliente confirma o pagamento. O Controller conclui o pedido, finalizando a transação. A View exibe a tela de pedido concluído ao Cliente.
