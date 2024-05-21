@@ -2,26 +2,36 @@ Participantes: Caroline Cabral - 32366256 Guilherme Dores - 32368089 Renata Ardi
 
 TG5 – Modularização – Diagrama de componentes
 
-![image](https://github.com/carolbegiato/TG1/assets/163134994/6848ddc1-7d2e-412f-af55-76360b823b35)
+![image](https://github.com/carolbegiato/TG1/assets/163134994/49567e0e-3f0b-4479-a453-9d3bdc749113)
 
 
-O diagrama de componentes da imagem representa um sistema de gerenciamento de pedidos para uma livraria online. O sistema é composto pelos seguintes componentes:
 
-**Interface Web:** Este componente fornece aos usuários uma interface para interagir com o sistema. Os usuários podem usar a interface web para navegar pelos livros disponíveis, adicionar livros ao carrinho de compras, fazer pedidos e gerenciar suas contas.
+O diagrama de componentes ilustra um sistema de venda de livros online. O sistema é composto por diversos componentes, cada um com uma função específica:
 
-**Serviço de Gerenciamento de Livros:** Este componente gerencia a informação sobre os livros disponíveis na livraria. O serviço de gerenciamento de livros inclui informações como título, autor, preço e disponibilidade.
+**Interface Web:** Fornece aos usuários uma interface para navegar pelo site, pesquisar livros, adicionar itens ao carrinho de compras e realizar o checkout.
 
-**Serviço de Avaliação de Estado:** Este componente avalia o estado do pedido e notifica o cliente sobre o andamento do pedido. O serviço de avaliação de estado também pode ser usado para rastrear o pedido e fornecer informações sobre o status do envio.
+**Serviço de gerenciamento de livros:** Gerencia o catálogo de livros, incluindo informações como título, autor, preço e disponibilidade.
 
-**Serviço de Pagamentos:** Este componente processa os pagamentos dos pedidos. O serviço de pagamentos se integra com gateways de pagamento para garantir transações seguras.
+**Serviço de avaliação de estado:** Avalia o estado do pedido, incluindo o status do pagamento, o status do envio e a localização do pedido.
 
-**Serviço de Processamento de Pedidos e Envio:** Este componente processa os pedidos e os envia para o cliente. O serviço de processamento de pedidos e envio inclui tarefas como embalar o pedido, gerar a etiqueta de envio e enviar o pedido para a transportadora.
+**Serviço de pagamentos:** Processa pagamentos por meio de cartões de crédito, débito ou outras formas de pagamento.
 
-**Serviço de Notificações:** Este componente envia notificações aos clientes sobre o status de seus pedidos. As notificações podem ser enviadas por e-mail, SMS ou notificações push.
+**Serviço de processamento de pedidos e envio:** Processa pedidos, incluindo a geração de etiquetas de envio e o envio dos pedidos para os clientes.
 
-**Conexões entre Componentes**
+**Serviço de notificações:** Envia notificações aos usuários sobre o status de seus pedidos, incluindo confirmação de compra, atualização de status e entrega.
 
-Os componentes do sistema estão conectados entre si por linhas. As linhas representam as dependências entre os componentes. Por exemplo, a interface web depende do serviço de gerenciamento de livros para exibir informações sobre os livros disponíveis. O serviço de avaliação de estado depende do serviço de processamento de pedidos e envio para obter informações sobre o status do pedido.
+**Conexões entre os componentes**
 
-As conexões entre os componentes são necessárias para que o sistema funcione corretamente. Cada componente precisa ser capaz de se comunicar com os outros componentes para realizar sua função.
+Os componentes do sistema estão conectados entre si por meio de interfaces. Uma interface define os métodos que um componente pode chamar para interagir com outro componente.
 
+**Interface Web:** A interface Web se conecta ao serviço de gerenciamento de livros para obter informações sobre os livros disponíveis. Também se conecta ao serviço de avaliação de estado para obter informações sobre o status dos pedidos e ao serviço de notificações para enviar notificações aos usuários.
+
+**Serviço de gerenciamento de livros:** O serviço de gerenciamento de livros se conecta ao serviço de pagamentos para processar pagamentos e ao serviço de processamento de pedidos e envio para enviar pedidos.
+
+**Serviço de avaliação de estado:** O serviço de avaliação de estado se conecta ao serviço de pagamentos para obter informações sobre o status dos pagamentos e ao serviço de processamento de pedidos e envio para obter informações sobre o status dos envios.
+
+**Serviço de pagamentos:** O serviço de pagamentos se conecta ao serviço de gerenciamento de livros para obter informações sobre o pedido e ao serviço de notificações para enviar notificações aos usuários sobre o status do pagamento.
+
+**Serviço de processamento de pedidos e envio:** O serviço de processamento de pedidos e envio se conecta ao serviço de gerenciamento de livros para obter informações sobre o pedido e ao serviço de notificações para enviar notificações aos usuários sobre o status do envio.
+
+**Serviço de notificações:** O serviço de notificações se conecta ao serviço de avaliação de estado para obter informações sobre o status dos pedidos e ao serviço de pagamentos para obter informações sobre o status dos pagamentos.
